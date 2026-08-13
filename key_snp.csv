@@ -1,0 +1,12 @@
+rsid,gene,nutrient,effect_allele,consequence,notes
+rs855791,TMPRSS6,Iron,A,missense,Strong iron status effect
+rs4820268,TMPRSS6,Iron,G,synonymous,Associated with lower iron
+rs3811647,TF,Iron,A,intron,Transferrin related
+rs1799852,TF,Iron,A,synonymous,Transferrin
+rs1800562,HFE,Iron,A,missense,Rare in Africans
+rs7501331,BCMO1,Vitamin A,T,missense,Beta-carotene conversion
+rs12934922,BCMO1,Vitamin A,A,missense,Conversion efficiency
+rs6564851,BCMO1,Vitamin A,G,intron,Carotenoid levels
+rs1047626,SLC30A9,Zinc,G,missense,Zinc transporter
+rs1871534,SLC30A9,Zinc,A,missense,Higher in Africans
+rs11126936,SLC30A8,Zinc,T,intron,Zinc transporter

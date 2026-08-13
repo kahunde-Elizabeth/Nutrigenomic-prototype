@@ -1,0 +1,16 @@
+food_id,food_name,local_name,category,energy_kcal,protein_g,fat_g,iron_mg,zinc_mg,vitamin_a_rae_ug,vitamin_c_mg,notes
+1,Matooke (green banana),Matooke,Staple,89,1.3,0.2,0.6,0.2,0,18,Steamed/boiled
+2,Cassava fresh root,Cassava,Staple,160,1.4,0.3,0.3,0.3,1,20.6,Boiled
+3,Cassava flour,Atap / Cassava flour,Staple,340,1.5,0.5,1.1,0.7,0,0,Dried
+4,Maize flour white refined,Posho,Staple,360,7.3,1.5,1.1,0.7,0,0,Most common
+5,Millet flour (finger millet),Millet,Staple,340,7.5,1.5,4.5,2.0,0,0,High iron
+6,Sweet potato white,Mugoyo,Staple,86,1.6,0.2,0.6,0.3,0,2.4,Boiled
+7,Sweet potato orange (OFSP),Orange sweet potato,Staple,90,1.7,0.2,0.6,0.3,400,20,High vitamin A
+8,Beans (Pinto / K20),Beans,Legume,127,8.7,0.5,2.5,1.0,0,1.0,Boiled
+9,Groundnuts,G-nuts,Legume,567,25.8,49,4.6,3.3,0,0,Roasted
+10,Cowpea leaves,Ekisula / Cowpea leaves,Vegetable,45,4.5,0.5,2.5,0.5,300,30,Boiled
+11,Amaranth leaves,Dodo,Vegetable,40,3.5,0.4,3.0,0.6,400,40,Boiled
+12,Pumpkin leaves,Pumpkin leaves,Vegetable,30,3.0,0.3,2.0,0.4,200,25,Boiled
+13,Spinach / Sukuma,Sukuma wiki,Vegetable,23,2.9,0.4,2.7,0.5,469,28,Boiled
+14,Rice white,Rice,Staple,130,2.7,0.3,0.8,0.5,0,0,Boiled
+15,Sorghum flour,Sorghum,Staple,339,8.0,3.0,3.5,1.5,0,0,
